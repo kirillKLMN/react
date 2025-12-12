@@ -1,0 +1,39 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "title": "Изучить React",
+      "description": "Пройти основы: компоненты, props, state, hooks",
+      "completed": false,
+      "createdAt": "2025-01-01T10:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Изучить TypeScript",
+      "description": "Разобраться с типами, интерфейсами, дженериками",
+      "completed": true,
+      "createdAt": "2025-01-01T11:00:00.000Z"
+    },
+    {
+      "id": "3",
+      "title": "Настроить TanStack Query",
+      "description": "Понять концепции queries и mutations",
+      "completed": false,
+      "createdAt": "2025-01-01T12:00:00.000Z"
+    },
+    {
+      "id": "4",
+      "title": "Создать компоненты",
+      "description": "TodoList, TodoItem, TodoForm",
+      "completed": false,
+      "createdAt": "2025-01-01T13:00:00.000Z"
+    },
+    {
+      "id": "5",
+      "title": "Добавить стилизацию",
+      "description": "Использовать Mantine UI компоненты",
+      "completed": false,
+      "createdAt": "2025-01-01T14:00:00.000Z"
+    }
+  ]
+}
